@@ -8,7 +8,7 @@
 <description>Feed RSS personale per ascoltare L'Amaca di Michele Serra su client podcast.</description>
 <language>it-it</language>
 <copyright>Contenuti GEDI Gruppo Editoriale. Feed personale non ufficiale.</copyright>
-<lastBuildDate>Fri, 04 Dec 2026 09:30:50 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 06:05:30 +0000</lastBuildDate>
 
 <itunes:author>Michele Serra</itunes:author>
 <itunes:summary>L'Amaca di Michele Serra.</itunes:summary>
@@ -24,6 +24,18 @@
 </image>
 
 
+    <item>
+      <title><![CDATA[La cultura della bocca chiusa]]></title>
+      <guid isPermaLink="false">rep-locali:audio:425773212</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Michele Serra</author>
+      <itunes:author>Michele Serra</itunes:author>
+      <itunes:duration>00:02:38</itunes:duration>
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/04/1365696/1365696-thumb-spotify-800-v2_amacaserra_05_12_2026.jpg"/>
+      <description><![CDATA[00:02:38]]></description>
+      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/04/1365696/1365696-mp3-audio-128-v2_amacaserra_05_12_2026.mp3" type="audio/mpeg"/>
+    </item>
+    
     <item>
       <title><![CDATA[La scienza e i maccheroni]]></title>
       <guid isPermaLink="false">rep-locali:audio:425770749</guid>
@@ -130,18 +142,6 @@
       <itunes:image href="https://www.repstatic.it/video/photo/2026/11/24/1360616/1360616-thumb-spotify-800-amacaserra_25_11_2026.jpg"/>
       <description><![CDATA[00:02:10]]></description>
       <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/11/24/1360616/1360616-mp3-audio-128-amacaserra_25_11_2026.mp3" type="audio/mpeg"/>
-    </item>
-    
-    <item>
-      <title><![CDATA[Un'accusa che non è un'accusa]]></title>
-      <guid isPermaLink="false">rep-locali:audio:425744726</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <author>Michele Serra</author>
-      <itunes:author>Michele Serra</itunes:author>
-      <itunes:duration>00:02:18</itunes:duration>
-      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/23/1360153/1360153-thumb-spotify-800-amacaserra_24_11_2026.jpg"/>
-      <description><![CDATA[00:02:18]]></description>
-      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/11/23/1360153/1360153-mp3-audio-128-amacaserra_24_11_2026.mp3" type="audio/mpeg"/>
     </item>
     
 
