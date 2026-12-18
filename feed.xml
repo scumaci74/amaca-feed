@@ -8,7 +8,7 @@
 <description>Feed RSS personale per ascoltare L'Amaca di Michele Serra su client podcast.</description>
 <language>it-it</language>
 <copyright>Contenuti GEDI Gruppo Editoriale. Feed personale non ufficiale.</copyright>
-<lastBuildDate>Thu, 17 Dec 2026 09:30:59 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 06:05:27 +0000</lastBuildDate>
 
 <itunes:author>Michele Serra</itunes:author>
 <itunes:summary>L'Amaca di Michele Serra.</itunes:summary>
@@ -24,6 +24,18 @@
 </image>
 
 
+    <item>
+      <title><![CDATA[Nel paese dei controsoffitti]]></title>
+      <guid isPermaLink="false">rep-locali:audio:425805528</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Michele Serra</author>
+      <itunes:author>Michele Serra</itunes:author>
+      <itunes:duration>00:02:12</itunes:duration>
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/17/1372109/1372109-thumb-spotify-800-amacaserra_18_12_2026.jpg"/>
+      <description><![CDATA[00:02:12]]></description>
+      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/17/1372109/1372109-mp3-audio-128-amacaserra_18_12_2026.mp3" type="audio/mpeg"/>
+    </item>
+    
     <item>
       <title><![CDATA[Il leader che vorrei]]></title>
       <guid isPermaLink="false">rep-locali:audio:425801456</guid>
@@ -130,18 +142,6 @@
       <itunes:image href="https://www.repstatic.it/video/photo/2026/12/07/1366762/1366762-thumb-spotify-800-amaca_ok_08_dicembre.jpg"/>
       <description><![CDATA[00:02:13]]></description>
       <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/07/1366762/1366762-mp3-audio-128-amaca_ok_08_dicembre.mp3" type="audio/mpeg"/>
-    </item>
-    
-    <item>
-      <title><![CDATA[La rivincita della polis]]></title>
-      <guid isPermaLink="false">rep-locali:audio:425775361</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <author>Michele Serra</author>
-      <itunes:author>Michele Serra</itunes:author>
-      <itunes:duration>00:02:12</itunes:duration>
-      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/05/1366116/1366116-thumb-spotify-800-amaca_ok_06_dicembre.jpg"/>
-      <description><![CDATA[00:02:12]]></description>
-      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/05/1366116/1366116-mp3-audio-128-amaca_ok_06_dicembre.mp3" type="audio/mpeg"/>
     </item>
     
 
