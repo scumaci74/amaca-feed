@@ -8,7 +8,7 @@
 <description>Feed RSS personale per ascoltare L'Amaca di Michele Serra su client podcast.</description>
 <language>it-it</language>
 <copyright>Contenuti GEDI Gruppo Editoriale. Feed personale non ufficiale.</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 09:30:56 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 06:05:35 +0000</lastBuildDate>
 
 <itunes:author>Michele Serra</itunes:author>
 <itunes:summary>L'Amaca di Michele Serra.</itunes:summary>
@@ -24,6 +24,18 @@
 </image>
 
 
+    <item>
+      <title><![CDATA[Il mandante e l'elettore]]></title>
+      <guid isPermaLink="false">rep-locali:audio:425831289</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Michele Serra</author>
+      <itunes:author>Michele Serra</itunes:author>
+      <itunes:duration>00:02:14</itunes:duration>
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/28/1376958/1376958-thumb-spotify-800-amacaserra_29_12_2026.jpg"/>
+      <description><![CDATA[00:02:14]]></description>
+      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/28/1376958/1376958-mp3-audio-128-amacaserra_29_12_2026.mp3" type="audio/mpeg"/>
+    </item>
+    
     <item>
       <title><![CDATA[Nessuna difesa per Cuba]]></title>
       <guid isPermaLink="false">rep-locali:audio:425827530</guid>
@@ -130,18 +142,6 @@
       <itunes:image href="https://www.repstatic.it/video/photo/2026/12/15/1370755/1370755-thumb-spotify-800-amacaserra_16_12_2026.jpg"/>
       <description><![CDATA[00:02:17]]></description>
       <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/15/1370755/1370755-mp3-audio-128-amacaserra_16_12_2026.mp3" type="audio/mpeg"/>
-    </item>
-    
-    <item>
-      <title><![CDATA[Per incontrarsi bisogna scomodarsi]]></title>
-      <guid isPermaLink="false">rep-locali:audio:425795929</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <author>Michele Serra</author>
-      <itunes:author>Michele Serra</itunes:author>
-      <itunes:duration>00:02:23</itunes:duration>
-      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/15/1370121/1370121-thumb-spotify-800-amaca_15_12_2026.jpg"/>
-      <description><![CDATA[00:02:23]]></description>
-      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/15/1370121/1370121-mp3-audio-128-amaca_15_12_2026.mp3" type="audio/mpeg"/>
     </item>
     
 
